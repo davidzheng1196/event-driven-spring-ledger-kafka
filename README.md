@@ -1,4 +1,4 @@
-Event-Driven Ledger
+## Event-Driven Ledger
 
 A production-style backend service built with Spring Boot 3, AOP, and Apache Kafka, designed to demonstrate clean architecture principles, cross-cutting concerns, and event-driven system design.
 
@@ -16,7 +16,7 @@ Clean service-layer separation
 
 Scalable event-driven design patterns
 
-🏗 Architecture Highlights
+### Architecture Highlights
 
 Spring Boot 3 (Java 17)
 
@@ -36,7 +36,7 @@ Idempotent consumers
 
 Event replay and resilience patterns
 
-🎯 Purpose
+ ### Purpose
 
 This project was built to explore:
 
